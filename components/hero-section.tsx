@@ -40,17 +40,25 @@ export function HeroSection() {
               Get In Touch
             </a>
             <a
-              className="text-lg px-8 py-[9px] flex  hover:bg-[#5c2eac] rounded-md border border-gray-300 hover:text-white"
-              href="/Mohamed_Ali_web_CV.pdf"
+              className="text-lg px-5 py-2 flex  hover:bg-[#5c2eac] rounded-md border border-gray-300 hover:text-white"
+              href="/Mohamed_Ali_web_CV.pdf "
               download="Mohamed Ali.pdf"
             >
               <Download className="mr-2 h-5 w-5" />
-              Download Resume
+              Download Web Resume
+            </a>
+            <a
+              className="text-lg px-5 py-2 flex  hover:bg-[#5c2eac] rounded-md border border-gray-300 hover:text-white"
+              href="/Mohamed_Ali_AI_CV_ATS_Optimized.pdf"
+              download="Mohamed Ali.pdf"
+            >
+              <Download className="mr-2 h-5 w-5" />
+              Download AI Resume
             </a>
           </div>
 
           {/* Social Links */}
-          <div className="flex justify-center space-x-2 mt-2">
+          <div className="flex justify-center space-x-2 ">
             <a
               href="https://github.com/mo2002222"
               className="p-3 text-center cursor-pointer hover:bg-[#5c2eac] hover:text-white rounded-md"
